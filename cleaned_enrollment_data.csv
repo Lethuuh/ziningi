@@ -1,0 +1,5 @@
+enrollment_id,student_id,course_id,semester,grade,name,major,enrollment_date,title,department,credits
+E001,S001,C101,2023-1,A,Thabo Mokoena,Computer Sci,2022-02-01,Intro to Programming,Computer Sci,3
+E002,S002,C102,2023-1,B+,Aisha Patel,Economics,2021-09-15,Microeconomics,Economics,3
+E003,S003,C103,2023-1,A-,Sipho Dlamini,Biology,2023-01-10,Cell Biology,Biology,4
+E004,S001,C102,2023-2,B,Thabo Mokoena,Computer Sci,2022-02-01,Microeconomics,Economics,3
